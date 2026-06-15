@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Consultation Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assest\Css\style.css">
+
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+
+                    Consultation Form
+
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+
+                            <a class="nav-link" href="index.html">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+                        <li class="nav-item">
+
+                            <a class="nav-link active" href="form.html">
+
+                                Form
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+    <main>
+
+        <section class="py-5">
+
+            <div class="container">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-md-6">
+
+                        <div class="card shadow p-4">
+
+                            <h2 class="text-center mb-4">
+
+                                Consultation Form
+
+                            </h2>
+
+                            <form id="myForm">
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+
+                                        Name
+
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        class="form-control">
+                                </div>
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+
+                                        Email
+
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        class="form-control">
+
+                                </div>
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+
+                                        Message
+
+                                    </label>
+
+                                    <textarea
+                                        id="message"
+                                        class="form-control"
+                                        rows="5">
+
+                                    </textarea>
+
+                                </div>
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary w-100">
+
+                                    Submit
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+
+        <p class="mb-0">
+
+             2026 Consultation Form
+
+        </p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        document.getElementById("myForm")
+        .addEventListener("submit", function(event){
+
+            event.preventDefault();
+
+            let name =
+            document.getElementById("name").value;
+
+            let email =
+            document.getElementById("email").value;
+
+            let message =
+            document.getElementById("message").value;
+
+            if(
+                name === "" ||
+                email === "" ||
+                message === ""
+            ){
+
+                alert("Please fill all fields");
+
+            }
+
+            else{
+
+                alert("Form submitted successfully");
+
+                document.getElementById("myForm").reset();
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
